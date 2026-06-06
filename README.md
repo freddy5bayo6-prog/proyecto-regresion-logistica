@@ -1,10 +1,10 @@
-# Proyecto Regresión Logística
+# Predicción de Fallos en Servidores
 
 ## Descripción
 
-Aplicación de Machine Learning para predecir fallos en servidores utilizando Regresión Logística.
+Aplicación desarrollada mediante Regresión Logística para predecir posibles fallos en servidores informáticos utilizando métricas de monitoreo.
 
-## Variables
+## Variables de Entrada
 
 - CPU
 - RAM
@@ -13,18 +13,17 @@ Aplicación de Machine Learning para predecir fallos en servidores utilizando Re
 
 ## Variable Objetivo
 
-- 0 = Sin fallo
+- 0 = Estable
 - 1 = Riesgo de fallo
 
-## Requisitos
+## Instalación
 
-- Python 3
-- Pandas
-- Scikit-Learn
+```bash
+pip install -r requirements.txt
+```
 
 ## Ejecución
 
 ```bash
-pip install -r requirements.txt
 python main.py
 ```
